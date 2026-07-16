@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umulkheyr ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('umulkheyr.jpg');
+background-size:cover;
+background-position:center;
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:450px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:25px;
+text-align:center;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+h1{
+font-size:32px;
+margin-bottom:15px;
+color:#ff77aa;
+text-shadow:0 0 10px #ff77aa;
+}
+
+p{
+line-height:1.7;
+margin-bottom:20px;
+font-size:18px;
+}
+
+.question{
+font-size:24px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+button{
+padding:14px 28px;
+margin:10px;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.yes{
+background:#ff0066;
+color:white;
+box-shadow:0 0 15px #ff0066;
+}
+
+.no{
+background:#555;
+color:white;
+}
+
+#result{
+margin-top:25px;
+font-size:20px;
+font-weight:bold;
+}
+
+.heart{
+position:fixed;
+color:#ff3366;
+pointer-events:none;
+animation:float 6s linear forwards;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(.5);
+opacity:1;
+}
+100%{
+transform:translateY(-10vh) scale(1.5);
+opacity:0;
+}
+}
+
+.spark{
+position:fixed;
+pointer-events:none;
+animation:boom 1.5s linear forwards;
+}
+
+@keyframes boom{
+0%{
+transform:scale(0);
+opacity:1;
+}
+100%{
+transform:scale(3);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💖 Umulkheyr Maxamud Abullahi 💖</h1>
+
+<p>
+Umulkheyr, waxaad tahay iftiinka qalbigayga,
+farxadda maalmahayga, iyo qofka aan mar walba
+ku ducaysto. Ma jiro eray si buuxda u qeexi kara
+inta aad ii qiimo badan tahay. ❤️🌹
+</p>
+
+<div class="question">
+Ma si dhab ah ayaad ii jeceshahay? 🥹❤️
+</div>
+
+<button class="yes" onclick="yesAnswer()">Haa ❤️</button>
+<button class="no" onclick="noAnswer()">Maya 💔</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+// Quluub duulaya
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(20+Math.random()*30)+'px';
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},6000);
+
+},300);
+
+// Haa la riixay
+function yesAnswer(){
+
+document.getElementById('result').innerHTML = `
+🥹❤️ <br><br>
+
+Mahadsanid jacaylkayga! <br><br>
+
+Waxaad tahay hadiyadda ugu quruxda badan ee
+nolosheyda. Waxaan kuu ballanqaadayaa inaan
+ku ixtiraamo, ku garab istaago, oo aan ku jeclaado
+qalbi daacad ah maalin kasta. <br><br>
+
+🌹 Waan ku jeclahay Umulkheyr! 🌹
+`;
+
+fireworks();
+
+}
+
+// Maya la riixay
+function noAnswer(){
+
+document.getElementById('result').innerHTML = `
+😢💔 <br><br>
+
+Waan ka xumahay jawaabtaada, laakiin waan
+ixtiraamayaa dareenkaaga. Waxaan kuu rajaynayaa
+farxad, caafimaad iyo guul mar walba. ❤️
+`;
+
+}
+
+// Fireworks
+function fireworks(){
+
+for(let i=0;i<120;i++){
+
+let s=document.createElement('div');
+
+s.className='spark';
+s.innerHTML='✨';
+
+s.style.left=Math.random()*100+'vw';
+s.style.top=Math.random()*100+'vh';
+s.style.fontSize=(15+Math.random()*20)+'px';
+
+document.body.appendChild(s);
+
+setTimeout(()=>{
+s.remove();
+},1500);
+
+}
+
+}
+</script>
+
+</body>
+</html>
